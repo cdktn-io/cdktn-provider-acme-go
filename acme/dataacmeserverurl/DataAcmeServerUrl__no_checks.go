@@ -7,6 +7,10 @@ package dataacmeserverurl
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAcmeServerUrl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAcmeServerUrl) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAcmeServerUrl) validateGetStringAttributeParameters(terra
 }
 
 func (d *jsiiProxy_DataAcmeServerUrl) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAcmeServerUrl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

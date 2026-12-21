@@ -7,6 +7,10 @@ package registration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_Registration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_Registration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_Registration) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (r *jsiiProxy_Registration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_Registration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

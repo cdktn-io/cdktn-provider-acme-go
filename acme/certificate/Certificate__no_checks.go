@@ -7,6 +7,10 @@ package certificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_Certificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_Certificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_Certificate) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (c *jsiiProxy_Certificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_Certificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
